@@ -1,0 +1,14 @@
+Kelompok : 08
+Waktu : 20261128-053952
+Kernel : 7.0.0-38-generic
+RAM : 3.3 GB
+Media : /home/elbardio29/media_a (/dev/sda2 ext4 29.4G) [dev=sda2]
+vm.dirty_ratio : 20
+vm.dirty_background_ratio : 10
+Read-ahead : 8192 kB
+lsblk :
+  NAME   MAJ:MIN RM  SIZE RO TYPE MOUNTPOINTS
+  sda      8:0    0   30G  0 disk 
+  ├─sda1   8:1    0    1M  0 part 
+  └─sda2   8:2    0   30G  0 part /
+  sr0     11:0    1 1024M  1 rom  
