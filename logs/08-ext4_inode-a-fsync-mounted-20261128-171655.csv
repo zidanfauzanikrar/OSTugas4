@@ -1,0 +1,16 @@
+inode,section,field,value
+13,superblock,block_size,4096
+13,superblock,inodes_per_group,16384
+13,superblock,inode_size,256
+13,superblock,desc_size,64
+13,gdt,group,0
+13,gdt,inode_table_block,41
+13,inode,i_mode,0100644
+13,inode,i_size,4096
+13,inode,i_links_count,1
+13,inode,i_mtime,1795860990.673558617 (2026-11-28 17:16:30)
+13,inode,i_ctime,1795860990.673558617 (2026-11-28 17:16:30)
+13,pointer,tipe,extent tree (eh_magic = 0xF30A)
+13,pointer,eh_entries,1
+13,pointer,eh_depth,0
+13,pointer,extent[0],logical 0, 1 blok, mulai blok 2097
